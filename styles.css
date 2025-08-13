@@ -1,0 +1,276 @@
+body{
+    background-color: #f1dfd2;
+    width:auto;
+    color:#4f4542;
+    font-family:Helvetica, sans-serif;
+}
+
+#hook{
+    width:100%;
+    text-align:left;
+    background-color: #f9c1a5;
+    padding:15px;
+}
+
+#hook h1{
+    font-size: 50px;
+    margin-top: 5px;
+    margin-bottom:10px;
+}
+
+#hook img{
+    display:none;
+}
+
+.times{
+    font-family:'Times New Roman', Times, serif;
+}
+
+#promotion{
+    width:auto;
+    text-align:center;
+    background-color:#f5ece8;
+}
+
+
+.bold{
+    font-weight:bold;
+}
+
+#promo{
+    width:80%;
+    margin:30px auto;
+    color:#1c5e62;
+}
+
+#cta{
+    background-color:#1c5e62;
+    color: #f5ece8;
+    border-radius:50px;
+    font-size: 20px;
+    padding:10px;
+    font-family: Helvetica, sans-serif;
+    margin-bottom:30px;
+}
+
+#main-content{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    width:100%;
+}
+
+.description{
+    width:85%;
+    margin:auto;
+    text-align:center;
+    padding:10px;
+}
+
+.section{
+        width:100%;
+        padding-top:30px;
+        padding-bottom:30px;
+    }
+
+.section h2{
+    text-align:center;
+    font-weight:bold;
+}
+
+#equipments{
+    width:80%;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items:center;
+    gap:10px;
+}
+
+.equipment{
+    width:18rem;
+}
+
+.locations{
+    background-color:#f5ece8;
+    margin-top:10px;
+    padding-bottom:20px;
+    width:100vw;
+}
+
+div .review{
+    display:flex;
+    flex-direction:column;
+    height:250px;
+    width:100vw;
+    position:relative;
+}
+
+
+svg{
+    position:absolute;
+    top:5%;
+    left:15%;
+}
+
+.comment{ 
+    height: 160px;
+    width:160px;
+    position:absolute;
+    top:15%;
+    right:15%;
+    text-align:right;
+}
+
+.comment h4{
+    position:absolute;
+    top:50%;
+    transform:translate(0,-50%)
+}
+
+.reviewer{
+    width:70%;
+    position:absolute;
+    top:95%;
+    left:20%;
+    text-align:left;
+    color: #4f4542;
+}
+
+.footer{
+    display:none;
+}
+
+#new-member-promo{
+    padding-top: 20px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+#more-details{
+    background-color:#4f4542 ;
+    border-radius:50px;
+    padding:10px;
+    font-family: Helvetica, sans-serif;
+    margin-bottom:30px;
+}
+
+#more-details a{
+    text-decoration:none;
+    color: #f5ece8;
+    display:block;
+    margin:auto;
+}
+
+#subscribe{
+    background-color:#f5ece8;
+    width:90%;
+    margin:auto;
+    padding-top:15px;
+    text-align:center;
+    border-radius:10px;
+}
+
+input[type=email]{
+    width:80%;
+}
+
+input[type=submit]{
+    margin:15px;
+}
+
+@media screen and (min-width:768px) {
+
+    #hook{
+        display:flex;
+        flex-direction:row;
+        justify-content:center;
+        margin:auto;
+    }
+
+    #hook-text{
+        margin:40px;
+        max-width: 430px;
+    }
+
+    #hook img{
+        display:inline-block;
+        width:40%;
+        max-width:390px;
+        height:auto;
+        object-fit:cover;
+        margin:40px;
+    }
+    #equipments{
+        flex-direction:row;
+    }
+
+    .equipment{
+        flex-basis:180px;
+        flex-grow:1;
+    }
+    .card-text{
+        height:70px;
+    }
+
+    .equipment{
+        flex-basis:180px;
+        flex-grow:1
+    }
+
+    .locations{
+        display:flex;
+        flex-direction:row;
+        justify-content:center;
+        margin:auto;
+    }
+
+    .locations h2{
+        text-align:left;
+        margin:50px;
+        max-width:300px;
+    }
+
+    .locations p{
+        margin-left:40px;
+        margin-right:40px;
+        max-width:580px;
+
+    }
+
+    div .review{
+    height: 150px;
+    }
+    
+    .comment {
+        height: 80px;
+        width: 300px;
+    }
+
+    #main-content{
+        padding-bottom:40px;
+    }
+        
+    .footer{
+        display:block;
+        background-color: #f9c1a5;
+        width:100%;
+        text-align:center;
+        padding-top:10px;
+        padding-bottom:10px;
+        position:fixed;
+        bottom:0;
+        left:0;
+    }
+
+    .footer p{
+        margin:auto;
+    }
+
+    #subscribe{
+        max-width:550px;
+    }
+} 
